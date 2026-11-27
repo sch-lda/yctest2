@@ -6,7 +6,7 @@ on:
 
 jobs:
   ybuild2:
-    runs-on: windows-latest
+    runs-on: windows-2022
     name: Build Yim v2 and Golt
     env:
       CCACHE_DIR: ${{ github.workspace }}\.ccache
